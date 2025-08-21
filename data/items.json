@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "category": "Electronics",
+    "price": 2499
+  },
+  {
+    "id": 2,
+    "name": "Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 3,
+    "name": "Ultra‑Wide Monitor",
+    "category": "Electronics",
+    "price": 999
+  },
+  {
+    "id": 4,
+    "name": "Ergonomic Chair",
+    "category": "Furniture",
+    "price": 799
+  },
+  {
+    "name": "Vinod",
+    "category": "Electronics",
+    "price": 10,
+    "id": 1755799782667
+  },
+  {
+    "name": "Vinod",
+    "category": "Electronics",
+    "price": 10,
+    "id": 1755799855903
+  },
+  {
+    "name": "Vinod",
+    "category": "Electronics",
+    "price": 10,
+    "id": 1755799901641
+  },
+  {
+    "name": "Vinod",
+    "category": "Electronics",
+    "price": 10,
+    "id": 1755800092833
+  },
+  {
+    "name": "Vinod",
+    "category": "Electronics",
+    "price": 10,
+    "id": 1755800096253
+  },
+  {
+    "name": "Vinod",
+    "category": "Electronics",
+    "price": 10,
+    "id": 1755800162243
+  },
+  {
+    "name": "Vinod",
+    "category": "Electronics",
+    "price": 10,
+    "id": 1755800247134
+  },
+  {
+    "name": "Vinod",
+    "category": "Electronics",
+    "price": 10,
+    "id": 1755800250333
+  }
+]
